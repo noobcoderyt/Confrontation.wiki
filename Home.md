@@ -5,3 +5,7 @@ Confrontation is a console based game written in Python, which helps the players
 
 In the game, you play as Linus, a member of a hacker group called "The Last Users". The story is set in the year 2050, when Artificial Intelligence has taken over the world and the internet consists of only 10% humans, as the rest are bots.
 Your goal in the game is to shut down AI and the corporate giants in the world, to restore the internet to its real state.
+
+Here are the guides to the missions:-
+- [Mission 1](https://github.com/noobcoderyt/Confrontation/wiki/Mission-1)
+- [Mission 2](https://github.com/noobcoderyt/Confrontation/wiki/Mission-2)
